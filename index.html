@@ -426,12 +426,12 @@ embarazo:
     - fecha: 2026-10-14
       estudio: "Ecografía"
       preparacion: "No requiere preparación."
-      estado: pendiente
+      estado: realizado
       link: null
 
   salud:
     sintomas_actuales:
-      - nauseas
+      - ocasionalmente dolores en el bajo-vientre
       - antojos
 
     medicamentos:
@@ -442,7 +442,7 @@ embarazo:
     observaciones: []
 
   bebe:
-    nombre_provisorio: [Amadeo, Greta]
+    nombre_provisorio: [Amadeo, Ambar]
     sexo: desconocido
     controles_relevantes: []
     observaciones: []
@@ -463,7 +463,7 @@ embarazo:
     decisiones: []
 
   metadata:
-    ultima_actualizacion: 2026-09-02
+    ultima_actualizacion: 2026-12-02
     version: 7
 </script>
 
@@ -528,7 +528,7 @@ const SIZE_ANCHORS = { t1: 6, l1: 0.28, t2: 8, l2: 1.65, t3: 12, l3: 5.5, t4:20,
 
 function fetalSizeCm(gestDaysExact){
   const t = gestDaysExact / 7; // semana de gestación, en decimales
-  const { t1, l1, t2, l2, t3, l3, t4, l4 } = SIZE_ANCHORS;
+  const { t1, l1, t2, l2, t3, l3, t4, l4, t5, l5, t6, l6 } = SIZE_ANCHORS;
   if (t <= t1) return l1;
   if (t <= t2){
     const k = Math.log(l2 / l1) / (t2 - t1);
